@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-08T10:33:49 IST" name="Suite" finished-at="2026-07-08T10:34:06 IST" duration-ms="16755">
+    <groups>
+    </groups>
+    <test started-at="2026-07-08T10:33:49 IST" name="Test" finished-at="2026-07-08T10:34:06 IST" duration-ms="16755">
+      <class name="TestFacebookLogin.Testing">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestFacebookLogin.Testing@139982de]" started-at="2026-07-08T10:33:49 IST" name="setUp" finished-at="2026-07-08T10:33:57 IST" duration-ms="7386" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="createNewAcccountTest()[pri:1, instance:TestFacebookLogin.Testing@139982de]" started-at="2026-07-08T10:33:57 IST" name="createNewAcccountTest" finished-at="2026-07-08T10:33:58 IST" duration-ms="1154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createNewAcccountTest -->
+        <test-method signature="formFilling()[pri:2, instance:TestFacebookLogin.Testing@139982de]" started-at="2026-07-08T10:33:58 IST" name="formFilling" finished-at="2026-07-08T10:34:02 IST" depends-on-methods="TestFacebookLogin.Testing.createNewAcccountTest" duration-ms="4320" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- formFilling -->
+        <test-method signature="validationOfPhoneNoMessage()[pri:3, instance:TestFacebookLogin.Testing@139982de]" started-at="2026-07-08T10:34:02 IST" name="validationOfPhoneNoMessage" finished-at="2026-07-08T10:34:02 IST" depends-on-methods="TestFacebookLogin.Testing.formFilling" duration-ms="62" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validationOfPhoneNoMessage -->
+        <test-method signature="validationOfPasswordMessage()[pri:4, instance:TestFacebookLogin.Testing@139982de]" started-at="2026-07-08T10:34:02 IST" name="validationOfPasswordMessage" finished-at="2026-07-08T10:34:02 IST" depends-on-methods="TestFacebookLogin.Testing.formFilling" duration-ms="68" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validationOfPasswordMessage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestFacebookLogin.Testing@139982de]" started-at="2026-07-08T10:34:02 IST" name="closeBrowser" finished-at="2026-07-08T10:34:06 IST" duration-ms="3664" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- TestFacebookLogin.Testing -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
